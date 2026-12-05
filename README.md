@@ -10,6 +10,7 @@ A lightweight, zero-dependency, self-hosted SIEM and real-time threat map for mo
 - **Zero External SaaS:** 100% local GeoIP lookups via `GeoLite2-City.mmdb` and API-key-free vector maps via OpenFreeMap.
 - **Multi-Theme & Multi-Map UI:** Switch live between **4 UI themes** (Obsidian Cyber, Emerald Matrix, Crimson Red-Team, Arctic Light) and **5 MapLibre vector maps** (Dark Ops, Fiord Navy, Positron, Liberty, Bright).
 - **Zero-Trust Ready:** Hardened `systemd` agent + Caddy mTLS protection for the dashboard and ingest API.
+<img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/437c10f0-475d-4327-a831-d2bd5c8330b2" />
 
 ## Quick Start
 
