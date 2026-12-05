@@ -18,5 +18,12 @@ A lightweight, zero-dependency, self-hosted SIEM and real-time threat map for mo
 cd backend
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-export INGEST_TOKEN="replace-with-256bit-random-hex"
+
+uvicorn main:app --host 127.0.0.1 --port 8000
+
+
+cd backend
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+
 uvicorn main:app --host 127.0.0.1 --port 8000
