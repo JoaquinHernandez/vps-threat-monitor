@@ -1,0 +1,29 @@
+[Unit]
+Description=VPS Threat Monitor Log Collector Agent
+After=network-online.target caddy.service fail2ban.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=threatmon
+Group=threatmon
+SupplementaryGroups=adm systemd-journal
+WorkingDirectory=/opt/threat-monitor/agent
+EnvironmentFile=/etc/threat-monitor/agent.env
+ExecStart=/opt/threat-monitor/agent/.venv/bin/python /opt/threat-monitor/agent/agent.py
+Restart=always
+RestartSec=3
+
+# Hardening & Sandboxing
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+ReadOnlyPaths=/var/log/caddy /var/log/fail2ban.log /opt/threat-monitor/GeoLite2-City.mmdb
+MemoryMax=64M
+CPUQuota=10%
+
+[Install]
+WantedBy=multi-user.target
