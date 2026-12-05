@@ -1,5 +1,6 @@
-# vps-threat-monitor
+
 # VPS Threat Monitor
+<img width="1456" height="720" alt="image" src="https://github.com/user-attachments/assets/ba366a90-c6eb-4d69-b4e9-378e335c3265" />
 
 A lightweight, zero-dependency, self-hosted SIEM and real-time threat map for monitoring **Caddy (mTLS)**, **OpenSSH**, and **Fail2ban** telemetry with offline **MaxMind GeoLite2** IP enrichment.
 
