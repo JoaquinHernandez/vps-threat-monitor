@@ -1,0 +1,5 @@
+sudo cp /opt/threat-monitor/deploy/Caddyfile /etc/caddy/Caddyfile
+
+# Validate syntax and reload Caddy
+sudo caddy validate --config /etc/caddy/Caddyfile
+sudo systemctl reload caddy
